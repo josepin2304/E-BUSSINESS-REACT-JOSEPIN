@@ -1,29 +1,28 @@
 import { useState, useEffect } from "react";
 
 function App() {
-  const [users, setUsers] = useState([]); // buat nyimpan data API
-  const [loading, setLoading] = useState(true); // indikator loading
+  const [users, setUsers] = useState([]); 
+  const [loading, setLoading] = useState(true); 
 
   useEffect(() => {
-    // fetch API saat komponen pertama kali tampil
     fetch("https://jsonplaceholder.typicode.com/users")
-      .then((response) => response.json()) // ubah data ke JSON
+      .then((response) => response.json()) 
       .then((data) => {
-        setUsers(data); // simpan data ke state
-        setLoading(false); // matikan loading
+        setUsers(data); 
+        setLoading(false); 
       })
       .catch((error) => {
         console.error("Gagal mengambil data API:", error);
         setLoading(false);
       });
-  }, []); // [] agar hanya dijalankan sekali saat komponen di-render
+  }, []); 
 
   return (
     <div style={{ padding: "20px", textAlign: "center" }}>
-      <h1>📋 Data Pengguna (Tugas 4)</h1>
+      <h1>Data Pengguna</h1>
 
       {loading ? (
-        <p>⏳ Sedang mengambil data...</p>
+        <p>Sedang mengambil data...</p>
       ) : (
         <table
           border="1"

@@ -1,8 +1,8 @@
 function Kontak() {
     return (
       <div>
-        <h1>Halaman Kontak</h1>
-        <p>Hubungi kami melalui email: <b>info@contoh.com</b></p>
+        <h1>Kontak</h1>
+        <p>Hubungi kami melalui email: <b>tamoryjaya@gmail.com</b></p>
       </div>
     );
   }

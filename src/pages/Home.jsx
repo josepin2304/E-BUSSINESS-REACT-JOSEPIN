@@ -1,8 +1,8 @@
 function Home() {
     return (
       <div>
-        <h1>Selamat Datang di Halaman Home</h1>
-        <p>Ini adalah halaman utama website React Router kamu 🚀</p>
+        <h1>Temukan produk pilihan dengan kualitas terbaik. </h1>
+        <p>Belanja mudah, cepat, dan terpercaya hanya di Toko Tamory Jaya </p>
       </div>
     );
   }
